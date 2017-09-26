@@ -1,5 +1,3 @@
-_Note, this wiki is under construction. We apologize for the mess!_
-
 ## Intro
 Interested in [Rixa](https://rixa.io) but need a little guidance? You've come to the right place. Check out the quick links below to get started, or join the [support Discord](https://rixa.io/invite).
 

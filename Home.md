@@ -2,7 +2,7 @@
 Interested in [Rixa](https://rixa.io) but need a little guidance? You've come to the right place. Check out the quick links below to get started, or join the [support Discord](https://rixa.io/invite).
 
 [Add Rixa to your server](https://rixa.io/add)  
-[Commands and Config](#)
+[Commands & Config](https://github.com/Rixa/Rixa/wiki/Commands-&-Config)
   
   
 

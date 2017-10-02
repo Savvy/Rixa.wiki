@@ -4,7 +4,7 @@
 
 > note: precede your command with the server-specific operator (i.e. `/` `?` `.`)
 
-### General Commands
+### General
 | Command  | Description | Usage |
 | ------------- | ------------- | ------------- |
 | youtube | Search Youtube for a music video  | `youtube` |
@@ -20,7 +20,7 @@
 
 ***
 
-### Moderation Commands
+### Moderation
 | Command  | Description | Usage |
 | ------------- | ------------- | ------------- |
 | toggleraidmode | Server getting spammed? Turn on RaidMode to disable the chat | `toggleraidmode` |
@@ -30,9 +30,21 @@
 | removerole | Remove a role from a member or list of members | `removerole <member1> [member2] <role> |
 | purge | Purge a members messages | `purge <member> [# of messages] |
 | mute | Mute a member | `mute <member>` |
-| pm | PM a message to all members of the server | `pm <message>` |
+| pm | [CURRENTLY DISABLED] ~PM a message to all members of the server~ | `pm <message>` |
 
 _See permissions below to restrict or allow access to certain commands_
+
+***
+
+### Configuration
+| Command  | Description | Usage |
+| ------------- | ------------- | ------------- |
+| greetings | Set the welcome channel | `config set greetings <channel ID>` |
+| farewell | Set the farewell channel | `config set farewell <channel ID>` |
+| joinMessage | Set the message sent to the welcome channel when a member joins the server (view below for variables) | `config joinMessage <message>` |
+| quitMessage | Set the message sent to the welcome channel when a member leaves the server (view below for variables) | `config quitMessage <message>` |
+| description | Set server description shown in `serverinfo` and on the website | `config description <description>` |
+
 
 ***
 

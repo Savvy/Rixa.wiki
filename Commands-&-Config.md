@@ -1,15 +1,53 @@
 > Hey! This page is **far** from complete so if you need help, [join the discord](https://rixa.io/invite) or use the `help` command.
 
+> Commands are read as `<required input>` `[optional input]`.
+
+> note: precede your command with the server-specific operator (i.e. `/` `?` `.`)
+
 ### General Commands
 | Command  | Description | Usage |
 | ------------- | ------------- | ------------- |
 | youtube | Search Youtube for a music video  | `youtube` |
 | serverinfo | Display info about the server | `serverinfo` |
-| ud, urbandictionary | Search UD for a definition | `ud [search term]` |
+| ud, urbandictionary | Search UD for a definition | `ud <search term>` |
 | ping | Check your response time to the server | `ping` |
-| toggleraidmode | Server getting spammed? Turn on RaidMode to disable the chat | `toggleraidmode` |
 | help | Have Rixa DM you a list of commands | `help` |
 | leaderboard | If levels are enabled, show the server leaderboard | `leaderboard` |
-| rank | Display your rank and level on the server | `rank` |
+| rank | If levels are enabled, display your rank and level on the server | `rank` |
 | info | View info about Rixa | `info` |
-> _note: precede your command with the server-specific operator (i.e. / ? .)_
+| color | View a HEX/RGB color | `color <hex|RGB>` |
+
+
+***
+
+### Moderation Commands
+| Command  | Description | Usage |
+| ------------- | ------------- | ------------- |
+| toggleraidmode | Server getting spammed? Turn on RaidMode to disable the chat | `toggleraidmode` |
+| kick | Kick a member from the server | `kick <member>` |
+| ban | Ban a member from the server | `ban <member> |
+| addrole | Add a role to a member or list of members | `addrole <member1> [member2] <role> |
+| removerole | Remove a role from a member or list of members | `removerole <member1> [member2] <role> |
+| purge | Purge a members messages | `purge <member> [# of messages] |
+| mute | Mute a member | `mute <member>` |
+| pm | PM a message to all members of the server | `pm <message>` |
+
+_See permissions below to restrict or allow access to certain commands_
+
+***
+
+### Permissions
+To add or remove a permission to a role or member, use one of the respective commands: `/addPerm <role|member> <perm>`
+
+| Permission | Description |
+| ------------- | ------------- |
+| `MUTE` | Controls use of the `mute` command |
+| `ADD_ROLE` | Controls use of `addrole` |
+| `REMOVE_ROLE` | Controls use of `removerole` |
+| `CLEAR_CHAT` | Controls use of `clear` |
+| `ACCESS_CONFIG` | Dangerous permission to grant, allow full Rixa config access |
+| `PM_MESSAGE` | Controls access to `pm` |
+| `KICK_MEMBER` | Controls access to `kick` |
+| `BAN_MEMBER` | Controls access to `ban` |
+| `BATCH_MOVE` | Controls access to `batchmove` |
+| `TOGGLE_RAIDMODE` | Controls access to `toggleraidmode` |

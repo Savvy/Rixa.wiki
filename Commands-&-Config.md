@@ -25,10 +25,10 @@
 | ------------- | ------------- | ------------- |
 | toggleraidmode | Server getting spammed? Turn on RaidMode to disable the chat | `toggleraidmode` |
 | kick | Kick a member from the server | `kick <member>` |
-| ban | Ban a member from the server | `ban <member> |
-| addrole | Add a role to a member or list of members | `addrole <member1> [member2] <role> |
-| removerole | Remove a role from a member or list of members | `removerole <member1> [member2] <role> |
-| purge | Purge a members messages | `purge <member> [# of messages] |
+| ban | Ban a member from the server | `ban <member>` |
+| addrole | Add a role to a member or list of members | `addrole <member1> [member2] <role>` |
+| removerole | Remove a role from a member or list of members | `removerole <member1> [member2] <role>` |
+| purge | Purge a members messages | `purge <member> [# of messages]` |
 | mute | Mute a member | `mute <member>` |
 | pm | [CURRENTLY DISABLED] ~PM a message to all members of the server~ | `pm <message>` |
 

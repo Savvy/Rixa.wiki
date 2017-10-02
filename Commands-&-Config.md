@@ -2,7 +2,7 @@
 
 > Commands are read as `<required input>` `[optional input]`.
 
-> note: precede your command with the server-specific operator (i.e. `/` `?` `.`)
+> note: precede your command with the server-specific operator (i.e. `/` `?` `.`). Use `@Rixa prefix` to find yours.
 
 ### General
 | Command  | Description | Usage |

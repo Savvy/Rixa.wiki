@@ -47,7 +47,7 @@ Here's a few things to keep in mind when entering commands:
 | mute | Mute a member | `mute <member>` |
 | pm | [CURRENTLY DISABLED] ~PM a message to all members of the server~ | `pm <message>` |
 
-_See permissions below to restrict or allow access to certain commands_
+> See [permissions](https://github.com/Rixa/Bot/wiki/Commands-&-Config#permissions) to restrict or allow access to certain commands
 
 &nbsp;
 
@@ -63,7 +63,7 @@ _See permissions below to restrict or allow access to certain commands_
 &nbsp;
 
 ### [Permissions](#permissions)
-To add or remove a permission to a role or member, use one of the respective commands: `/addPerm <role|member> <perm>`
+To add or remove a permission to a role or member, use one of the respective permissions: `addPerm <role|member> <permission-to-edit>`
 
 | Permission | Description |
 | ------------- | ------------- |

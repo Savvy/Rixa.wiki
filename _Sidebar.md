@@ -1,0 +1,5 @@
+[Notes](https://github.com/Rixa/Bot/wiki/Commands-&-Config#notes)
+[General](https://github.com/Rixa/Bot/wiki/Commands-&-Config#general)
+[Moderation](https://github.com/Rixa/Bot/wiki/Commands-&-Config#moderation)
+[Configuration](https://github.com/Rixa/Bot/wiki/Commands-&-Config#configuration)
+[Permissions](https://github.com/Rixa/Bot/wiki/Commands-&-Config#permissions)

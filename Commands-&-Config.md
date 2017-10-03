@@ -1,5 +1,15 @@
 > Hey! This page is **far** from complete so if you need help, [join the discord](https://rixa.io/invite) or use the `help` command.
 
+&nbsp;
+
+**Table of Contents**
+- [Notes](https://github.com/Rixa/Bot/wiki/Commands-&-Config#notes)
+- [General Commands](https://github.com/Rixa/Bot/wiki/Commands-&-Config#general)
+- [Moderation Commands](https://github.com/Rixa/Bot/wiki/Commands-&-Config#moderation)
+- [Configuration Commands](https://github.com/Rixa/Bot/wiki/Commands-&-Config#configuration)
+- [Role Permissions](https://github.com/Rixa/Bot/wiki/Commands-&-Config#permissions)
+
+&nbsp;
 
 ### [Notes](#notes)
 Here's a few things to keep in mind when entering commands.

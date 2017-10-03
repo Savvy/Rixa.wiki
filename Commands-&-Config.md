@@ -12,8 +12,8 @@
 &nbsp;
 
 ### [Notes](#notes)
-Here's a few things to keep in mind when entering commands.
-- Commands listed here are listed as `<required input>` `[optional input]`
+Here's a few things to keep in mind when entering commands:
+- Commands listed here are listed as `<required input>` `[optional input]`.
 - You must precede your command with the server-specific prefix, i.e. `/` `?` `.`. Use the `@Rixa prefix` command to find your server's prefix.
 - Commands that include a role or member can be entered with or without mentioning them, i.e. `@DiscoveryOV` or `DiscoveryOV`.
 

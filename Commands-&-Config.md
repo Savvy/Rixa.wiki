@@ -1,10 +1,16 @@
 > Hey! This page is **far** from complete so if you need help, [join the discord](https://rixa.io/invite) or use the `help` command.
 
-> Commands are read as `<required input>` `[optional input]`.
 
-> note: precede your command with the server-specific operator (i.e. `/` `?` `.`). Use `@Rixa prefix` to find yours.
+### [Notes](#notes)
+Here's a few things to keep in mind when entering commands.
+- Commands listed here are listed as `<required input>` `[optional input]`
+- You must precede your command with the server-specific prefix, i.e. `/` `?` `.`. Use the `@Rixa prefix` command to find your server's prefix.
+- Commands that include a role or member can be entered with or without mentioning them, i.e. `@DiscoveryOV` or `DiscoveryOV`.
 
-### General
+&nbsp;
+
+
+### [General](#general)
 | Command  | Description | Usage |
 | ------------- | ------------- | ------------- |
 | youtube | Search Youtube for a music video  | `youtube` |
@@ -17,10 +23,9 @@
 | info | View info about Rixa | `info` |
 | color | View a HEX/RGB color | `color <hex|RGB>` |
 
+&nbsp;
 
-***
-
-### Moderation
+### [Moderation](#Moderation)
 | Command  | Description | Usage |
 | ------------- | ------------- | ------------- |
 | toggleraidmode | Server getting spammed? Turn on RaidMode to disable the chat | `toggleraidmode` |
@@ -34,9 +39,9 @@
 
 _See permissions below to restrict or allow access to certain commands_
 
-***
+&nbsp;
 
-### Configuration
+### [Configuration](#Configuration)
 | Command  | Description | Usage |
 | ------------- | ------------- | ------------- |
 | greetings | Set the welcome channel | `config set greetings <channel ID>` |
@@ -45,10 +50,9 @@ _See permissions below to restrict or allow access to certain commands_
 | quitMessage | Set the message sent to the welcome channel when a member leaves the server (view below for variables) | `config quitMessage <message>` |
 | description | Set server description shown in `serverinfo` and on the website | `config description <description>` |
 
+&nbsp;
 
-***
-
-### Permissions
+### [Permissions](#permissions)
 To add or remove a permission to a role or member, use one of the respective commands: `/addPerm <role|member> <perm>`
 
 | Permission | Description |

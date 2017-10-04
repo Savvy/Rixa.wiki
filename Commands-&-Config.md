@@ -31,7 +31,7 @@ Here's a few things to keep in mind when entering commands:
 | leaderboard | If levels are enabled, show the server leaderboard | `leaderboard` |
 | rank | If levels are enabled, display your rank and level on the server | `rank` |
 | info | View info about Rixa | `info` |
-| color | View a HEX/RGB color | `color <hex|RGB>` |
+| color | View a HEX/RGB color | `color <hex\|RGB>` |
 
 &nbsp;
 

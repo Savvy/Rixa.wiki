@@ -63,7 +63,7 @@ Here's a few things to keep in mind when entering commands:
 &nbsp;
 
 ### [Permissions](#permissions)
-To add or remove a permission to a role or member, use one of the respective permissions: `addPerm <role|member> <permission-to-edit>`
+To add or remove a permission to a role or member, use one of the respective permissions: `config [addPerm|removePerm] <role|member> <permission-to-edit>`
 
 | Permission | Description |
 | ------------- | ------------- |
